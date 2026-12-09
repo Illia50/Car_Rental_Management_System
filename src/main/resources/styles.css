@@ -1,0 +1,281 @@
+/*
+ * Car Rental Management System
+ * Light, calm admin style: one text size (13px), white surfaces on a light grey background,
+ * one accent colour for actions, orange only for warnings. Pacifico is used only for the app name.
+ *
+ * text #1D2430   muted #6B7480   border #E3E6EA   background #F4F5F7
+ * accent #2B7A9B   navy #12263A   warning #E07A2F   danger #B5432F
+ */
+.root {
+    -fx-font-family: Arial, "Helvetica Neue", sans-serif;
+    -fx-font-size: 13px;
+    -fx-base: #FFFFFF;
+    -fx-background: #F4F5F7;
+    -fx-text-base-color: #1D2430;
+    -fx-accent: #2B7A9B;
+    -fx-focus-color: #2B7A9B;
+    -fx-faint-focus-color: transparent;
+}
+
+/* ---------- header ---------- */
+.app-header {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #E3E6EA transparent;
+    -fx-padding: 8 20 8 20;
+}
+.brand,
+.app-title {
+    -fx-font-family: "Pacifico";
+    -fx-font-size: 22px;
+    -fx-text-fill: #12263A;
+}
+.app-user {
+    -fx-text-fill: #6B7480;
+}
+
+/* ---------- buttons ---------- */
+.button {
+    -fx-background-color: #D5D9DE, white;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 6, 5;
+    -fx-padding: 6 14 6 14;
+    -fx-text-fill: #1D2430;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #C4CAD1, #F3F5F7;
+}
+.button:pressed {
+    -fx-background-color: #B5BCC4, #E9ECEF;
+}
+.button:focused {
+    -fx-background-color: #2B7A9B, white;
+}
+.button.primary,
+.dialog-pane .button:default {
+    -fx-background-color: #2B7A9B;
+    -fx-background-insets: 0;
+    -fx-background-radius: 6;
+    -fx-text-fill: white;
+}
+.button.primary:hover,
+.dialog-pane .button:default:hover {
+    -fx-background-color: #246A87;
+}
+.button.danger {
+    -fx-background-color: #EBC3BA, white;
+    -fx-text-fill: #B5432F;
+}
+.button.danger:hover {
+    -fx-background-color: #DFA99D, #FDF3F1;
+}
+.button:disabled {
+    -fx-opacity: 0.45;
+}
+
+/* ---------- inputs ---------- */
+.text-field,
+.password-field,
+.text-area,
+.combo-box-base,
+.date-picker > .text-field {
+    -fx-background-color: #D5D9DE, white;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 6, 5;
+    -fx-padding: 5 8 5 8;
+}
+.date-picker > .text-field {
+    -fx-background-radius: 6 0 0 6, 5 0 0 5;
+}
+.combo-box-base {
+    -fx-padding: 0;
+}
+.text-field:focused,
+.password-field:focused,
+.text-area:focused,
+.combo-box-base:focused,
+.date-picker > .text-field:focused {
+    -fx-background-color: #2B7A9B, white;
+}
+.text-area .content {
+    -fx-background-color: white;
+}
+.check-box .box {
+    -fx-background-color: #C4CAD1, white;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 4, 3;
+}
+.check-box:selected .box {
+    -fx-background-color: #2B7A9B;
+}
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+/* ---------- tabs ---------- */
+.tab-pane > .tab-header-area {
+    -fx-padding: 0 12 0 12;
+}
+.tab-pane > .tab-header-area > .tab-header-background {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #E3E6EA transparent;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 9 14 7 14;
+    -fx-border-color: transparent;
+    -fx-border-width: 0 0 2 0;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab .tab-label {
+    -fx-text-fill: #6B7480;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab:hover .tab-label {
+    -fx-text-fill: #1D2430;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab:selected {
+    -fx-border-color: transparent transparent #2B7A9B transparent;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab:selected .tab-label {
+    -fx-text-fill: #12263A;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab:selected .focus-indicator {
+    -fx-border-color: transparent;
+}
+
+/* ---------- list views ---------- */
+.crud-view {
+    -fx-padding: 4 20 0 20;
+}
+.toolbar {
+    -fx-padding: 10 0 10 0;
+    -fx-spacing: 8;
+}
+.table-view {
+    -fx-background-color: #E3E6EA, white;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 8, 7;
+    -fx-padding: 1;
+}
+.table-view:focused {
+    -fx-background-color: #E3E6EA, white;
+}
+.table-view .column-header-background {
+    -fx-background-color: #FAFBFC;
+    -fx-background-radius: 7 7 0 0;
+}
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #E3E6EA transparent;
+    -fx-size: 32;
+}
+.table-view .column-header .label {
+    -fx-text-fill: #6B7480;
+    -fx-alignment: center-left;
+    -fx-padding: 0 0 0 4;
+}
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #EEF0F3 transparent;
+    -fx-cell-size: 30;
+}
+.table-cell {
+    -fx-border-color: transparent;
+    -fx-padding: 0 8 0 8;
+    -fx-alignment: center-left;
+    -fx-text-fill: #1D2430;
+}
+.table-row-cell:hover {
+    -fx-background-color: #F7F9FA;
+}
+.table-row-cell.row-warning {
+    -fx-background-color: #FDF0E6;
+}
+.table-row-cell.row-warning .table-cell {
+    -fx-text-fill: #9A4A12;
+}
+.table-row-cell.row-muted .table-cell {
+    -fx-text-fill: #9AA2AB;
+}
+.table-row-cell:selected,
+.table-row-cell.row-warning:selected {
+    -fx-background-color: #DCEBF2;
+}
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #12263A;
+}
+.table-view .placeholder .label {
+    -fx-text-fill: #6B7480;
+}
+
+/* ---------- status bar ---------- */
+.status-bar {
+    -fx-background-color: white;
+    -fx-border-color: #E3E6EA transparent transparent transparent;
+    -fx-padding: 7 20 7 20;
+}
+.status-bar .label {
+    -fx-text-fill: #6B7480;
+}
+
+/* ---------- dialogs ---------- */
+.dialog-pane {
+    -fx-background-color: white;
+}
+.dialog-pane > .header-panel {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #E3E6EA transparent;
+    -fx-padding: 14 18 12 18;
+}
+.dialog-pane > .header-panel .label {
+    -fx-text-fill: #1D2430;
+    -fx-font-weight: bold;
+}
+.dialog-pane > .content {
+    -fx-padding: 16 18 8 18;
+}
+.dialog-pane > .button-bar > .container {
+    -fx-padding: 8 18 14 18;
+}
+.login-header {
+    -fx-spacing: 2;
+}
+.login-header .muted {
+    -fx-text-fill: #6B7480;
+}
+.error-label {
+    -fx-text-fill: #B5432F;
+}
+.quote-box {
+    -fx-background-color: #F7F9FA;
+    -fx-border-color: #E3E6EA;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 10;
+}
+
+/* ---------- reports ---------- */
+.report-total {
+    -fx-font-weight: bold;
+    -fx-text-fill: #12263A;
+}
+.chart {
+    -fx-padding: 8 0 0 0;
+}
+.chart-plot-background {
+    -fx-background-color: white;
+}
+.chart-vertical-grid-lines {
+    -fx-stroke: transparent;
+}
+.chart-horizontal-grid-lines {
+    -fx-stroke: #EEF0F3;
+}
+.chart-bar {
+    -fx-bar-fill: #2B7A9B;
+    -fx-background-radius: 4 4 0 0;
+}
+.axis {
+    -fx-tick-label-fill: #6B7480;
+}
